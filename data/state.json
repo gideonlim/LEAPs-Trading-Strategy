@@ -23,7 +23,7 @@
     }
   ],
   "pending_orders": [],
-  "last_run": "2026-12-10T09:52:39.519446+00:00",
+  "last_run": "2026-12-11T07:43:12.219135+00:00",
   "last_trade_date": "2026-04-28",
   "trades": [
     {
@@ -13335,6 +13335,19 @@
       "real_trades_today": false,
       "portfolio_value": 18939.95,
       "run_type": "monitor"
+    },
+    {
+      "timestamp": "2026-12-11T07:43:12.219135+00:00",
+      "duration_seconds": 0.024221,
+      "skipped": true,
+      "skip_reason": "Market closed",
+      "actions": [
+        "skip:"
+      ],
+      "errors": [],
+      "real_trades_today": false,
+      "portfolio_value": null,
+      "run_type": "trade"
     }
   ],
   "pending_followups": []
