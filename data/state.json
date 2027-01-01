@@ -23,7 +23,7 @@
     }
   ],
   "pending_orders": [],
-  "last_run": "2027-01-01T00:51:57.711912+00:00",
+  "last_run": "2027-01-01T01:59:21.085075+00:00",
   "last_trade_date": "2026-04-28",
   "trades": [
     {
@@ -8472,6 +8472,34 @@
           "days_remaining": 168
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T01:59:21.281117+00:00",
+      "cash": 1964.95,
+      "options_buying_power": 1964.95,
+      "portfolio_value": 18619.95,
+      "positions_market_value": 16655.0,
+      "num_positions": 1,
+      "underlying_prices": {
+        "SPY": 722.28
+      },
+      "positions": [
+        {
+          "symbol": "SPY270617C00570000",
+          "underlying": "SPY",
+          "strike": 570.0,
+          "expiry": "2027-06-17",
+          "qty": 1,
+          "avg_entry_price": 180.35,
+          "current_price": 166.55,
+          "market_value": 16655.0,
+          "cost_basis": 18035.0,
+          "unrealized_pl": -1380.0,
+          "unrealized_plpc": -0.07652,
+          "days_remaining": 167
+        }
+      ]
     }
   ],
   "runs": [
@@ -14407,6 +14435,17 @@
       "errors": [],
       "real_trades_today": false,
       "portfolio_value": null,
+      "run_type": "monitor"
+    },
+    {
+      "timestamp": "2027-01-01T01:59:21.085075+00:00",
+      "duration_seconds": 0.688225,
+      "skipped": false,
+      "skip_reason": null,
+      "actions": [],
+      "errors": [],
+      "real_trades_today": false,
+      "portfolio_value": 18619.95,
       "run_type": "monitor"
     }
   ],
